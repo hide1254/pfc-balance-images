@@ -1554,7 +1554,7 @@
   "051": {
     "date": "2026-12-01",
     "theme": "鮭・しらす",
-    "status": "承認済み",
+    "status": "投稿済み",
     "issue": 52,
     "reminded_eve": "2026-11-30T20:00+09:00",
     "reel_posting": "2026-12-01T12:00:12+09:00",
@@ -1562,7 +1562,10 @@
     "reel_id": "18152550883563735",
     "reel_permalink": "https://www.instagram.com/reel/DgY9tHoTFR-/",
     "posting": "2026-12-01T19:00:11+09:00",
-    "container": "18136696453788366"
+    "container": "18136696453788366",
+    "media_id": "18016880675762613",
+    "permalink": "https://www.instagram.com/p/DgZt2RlIMQb/",
+    "posted_at": "2026-12-01T19:01:14+09:00"
   },
   "052": {
     "date": "2026-12-02",
