@@ -1652,7 +1652,26 @@
     "container": "18137376706788366",
     "media_id": "17909138745354291",
     "permalink": "https://www.instagram.com/p/DgkBBTslhJd/",
-    "posted_at": "2026-12-05T19:01:05+09:00"
+    "posted_at": "2026-12-05T19:01:05+09:00",
+    "insights": {
+      "post": {
+        "reach": 0,
+        "views": 0,
+        "saved": 0,
+        "likes": 0,
+        "shares": 0,
+        "comments": 0
+      },
+      "reel": {
+        "reach": 5,
+        "views": 5,
+        "saved": 0,
+        "likes": 0,
+        "shares": 0,
+        "comments": 0
+      },
+      "at": "2026-12-05T21:00+09:00"
+    }
   },
   "056": {
     "date": "2026-12-06",
