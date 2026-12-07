@@ -1710,7 +1710,7 @@
   "057": {
     "date": "2026-12-07",
     "theme": "水分・飲み物",
-    "status": "承認済み",
+    "status": "投稿済み",
     "issue": 58,
     "reminded_eve": "2026-12-06T20:00+09:00",
     "reminded_am": "2026-12-07T09:00+09:00",
@@ -1719,7 +1719,10 @@
     "reel_id": "18148698361594726",
     "reel_permalink": "https://www.instagram.com/reel/DgoaeeHOY07/",
     "posting": "2026-12-07T19:00:10+09:00",
-    "container": "18137718592788366"
+    "container": "18137718592788366",
+    "media_id": "17898620772684367",
+    "permalink": "https://www.instagram.com/p/DgpKmuuFvWS/",
+    "posted_at": "2026-12-07T19:01:04+09:00"
   },
   "058": {
     "date": "2026-12-08",
