@@ -1746,7 +1746,7 @@
   "058": {
     "date": "2026-12-08",
     "theme": "大根・根菜",
-    "status": "承認済み",
+    "status": "投稿済み",
     "issue": 59,
     "reminded_eve": "2026-12-07T20:00+09:00",
     "reminded_am": "2026-12-08T09:00+09:00",
@@ -1755,7 +1755,10 @@
     "reel_id": "18494108716114078",
     "reel_permalink": "https://www.instagram.com/reel/Dgq_Q_ux4nQ/",
     "posting": "2026-12-08T19:00:13+09:00",
-    "container": "18137891251788366"
+    "container": "18137891251788366",
+    "media_id": "18056874587809824",
+    "permalink": "https://www.instagram.com/p/DgrvaeSlQuB/",
+    "posted_at": "2026-12-08T19:01:12+09:00"
   },
   "059": {
     "date": "2026-12-09",
