@@ -1782,7 +1782,7 @@
   "059": {
     "date": "2026-12-09",
     "theme": "火を使わない朝ごはん",
-    "status": "承認済み",
+    "status": "投稿済み",
     "issue": 61,
     "reminded_eve": "2026-12-08T20:00+09:00",
     "reminded_am": "2026-12-09T09:00+09:00",
@@ -1791,7 +1791,10 @@
     "reel_id": "18119347949633007",
     "reel_permalink": "https://www.instagram.com/reel/DguOaxahA1m/",
     "posting": "2026-12-09T19:00:12+09:00",
-    "container": "18138069949788366"
+    "container": "18138069949788366",
+    "media_id": "17916876531663747",
+    "permalink": "https://www.instagram.com/p/DguUNlwHLrb/",
+    "posted_at": "2026-12-09T19:01:15+09:00"
   },
   "060": {
     "date": "2026-12-10",
