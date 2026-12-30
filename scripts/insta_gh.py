@@ -350,12 +350,13 @@ def post_reel(day=None):
 
 def reel_caption(p):
     """リールの文章とタグは、画像の投稿と同じにしない（同じ日に同じ文・同じタグを2回出すと、インスタに止められやすい）。
-    1行目（表紙の言葉）＋夜の画像の案内。タグは reel_hashtags（画像と別のテーマ3つ）＋#おむすび先生。5個まで。
-    reel_hashtags が無い古い投稿は、これまでどおりテーマの先頭3つ＋#おむすび先生。"""
+    1行目（表紙の言葉）＋夜の画像の案内。タグは reel_hashtags（画像と別のテーマ）の先頭3つ。
+    reel_hashtags が無い古い投稿は、テーマの先頭3つ。
+    2026-12-30：Hide先生のアカウントなので「#おむすび先生」は付けない。枚数は投稿の枚数（6枚目のフォロー案内を含む）。"""
     first = p["caption"].split("\n")[0]
     base = p.get("reel_hashtags") or p["hashtags"]
-    tags = [h for h in base if h != "#おむすび先生"][:3] + ["#おむすび先生"]
-    return (f"{first}\n\n今夜19時に、5枚の図解でくわしく投稿します。\n"
+    tags = [h for h in base if h != "#おむすび先生"][:3]
+    return (f"{first}\n\n今夜19時に、{p['slides']}枚の図解でくわしく投稿します。\n"
             f"気になったら、プロフィールから見てね。\n\n{' '.join(dict.fromkeys(tags))}")
 
 
