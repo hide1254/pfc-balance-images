@@ -1886,17 +1886,11 @@
   "062": {
     "date": "2026-12-30",
     "theme": "糖質を抜けば痩せる？",
-    "status": "投稿済み",
     "issue": 83,
     "reel_posting": "2026-12-30T12:00:35+09:00",
     "reel_status": "投稿済み",
     "reel_id": "18167772049500677",
     "reel_permalink": "https://www.instagram.com/reel/Dhjo6lQB6XN/",
-    "posting": "2026-12-30T19:00:35+09:00",
-    "container": "18141888592788366",
-    "media_id": "18150956413587599",
-    "permalink": "https://www.instagram.com/p/DhkY8TtHOxL/",
-    "posted_at": "2026-12-30T19:01:32+09:00",
     "insights": {
       "post": {
         "reach": 0,
@@ -1915,7 +1909,16 @@
         "comments": 0
       },
       "at": "2026-12-30T21:00+09:00"
-    }
+    },
+    "old_post": {
+      "status": "投稿済み",
+      "posting": "2026-12-30T19:00:35+09:00",
+      "container": "18141888592788366",
+      "media_id": "18150956413587599",
+      "permalink": "https://www.instagram.com/p/DhkY8TtHOxL/",
+      "posted_at": "2026-12-30T19:01:32+09:00"
+    },
+    "status": "承認済み"
   },
   "063": {
     "date": "2026-12-31",
