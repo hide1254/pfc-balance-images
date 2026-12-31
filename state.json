@@ -1928,14 +1928,17 @@
   "063": {
     "date": "2026-12-31",
     "theme": "青魚（さば・いわし）",
-    "status": "承認済み",
+    "status": "投稿済み",
     "issue": 84,
     "reel_posting": "2026-12-31T12:00:36+09:00",
     "reel_status": "投稿済み",
     "reel_id": "17961088020319598",
     "reel_permalink": "https://www.instagram.com/reel/DhmNmUSBn86/",
     "posting": "2026-12-31T19:00:21+09:00",
-    "container": "18142071430788366"
+    "container": "18142071430788366",
+    "media_id": "18152665171594148",
+    "permalink": "https://www.instagram.com/p/Dhm9vEQkWg2/",
+    "posted_at": "2026-12-31T19:01:31+09:00"
   },
   "064": {
     "date": "2027-01-01",
