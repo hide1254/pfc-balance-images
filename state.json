@@ -1962,14 +1962,17 @@
   "064": {
     "date": "2027-01-01",
     "theme": "睡眠と食事",
-    "status": "承認済み",
+    "status": "投稿済み",
     "issue": 85,
     "reel_posting": "2027-01-01T12:00:32+09:00",
     "reel_status": "投稿済み",
     "reel_id": "18085688624554401",
     "reel_permalink": "https://www.instagram.com/reel/DhoyaFRhZA_/",
     "posting": "2027-01-01T19:00:19+09:00",
-    "container": "18142322488788366"
+    "container": "18142322488788366",
+    "media_id": "18145617364651190",
+    "permalink": "https://www.instagram.com/p/Dhpihn7lfC8/",
+    "posted_at": "2027-01-01T19:01:30+09:00"
   },
   "065": {
     "date": "2027-01-02",
