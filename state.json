@@ -1972,7 +1972,26 @@
     "container": "18142322488788366",
     "media_id": "18145617364651190",
     "permalink": "https://www.instagram.com/p/Dhpihn7lfC8/",
-    "posted_at": "2027-01-01T19:01:30+09:00"
+    "posted_at": "2027-01-01T19:01:30+09:00",
+    "insights": {
+      "post": {
+        "reach": 0,
+        "views": 0,
+        "saved": 0,
+        "likes": 0,
+        "shares": 0,
+        "comments": 0
+      },
+      "reel": {
+        "reach": 10,
+        "views": 10,
+        "saved": 0,
+        "likes": 0,
+        "shares": 0,
+        "comments": 0
+      },
+      "at": "2027-01-01T21:00+09:00"
+    }
   },
   "065": {
     "date": "2027-01-02",
