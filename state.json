@@ -1996,7 +1996,7 @@
   "065": {
     "date": "2027-01-02",
     "theme": "さつまいも・芋類",
-    "status": "承認済み",
+    "status": "投稿済み",
     "issue": 86,
     "reminded_eve": "2027-01-01T20:00+09:00",
     "reminded_am": "2027-01-02T09:00+09:00",
@@ -2005,7 +2005,10 @@
     "reel_id": "17925223434470098",
     "reel_permalink": "https://www.instagram.com/reel/DhrXKJHTAFU/",
     "posting": "2027-01-02T19:00:30+09:00",
-    "container": "18142488070788366"
+    "container": "18142488070788366",
+    "media_id": "17970612909463362",
+    "permalink": "https://www.instagram.com/p/DhsHUhuEamt/",
+    "posted_at": "2027-01-02T19:01:28+09:00"
   },
   "066": {
     "date": "2027-01-03",
