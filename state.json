@@ -2008,7 +2008,26 @@
     "container": "18142488070788366",
     "media_id": "17970612909463362",
     "permalink": "https://www.instagram.com/p/DhsHUhuEamt/",
-    "posted_at": "2027-01-02T19:01:28+09:00"
+    "posted_at": "2027-01-02T19:01:28+09:00",
+    "insights": {
+      "post": {
+        "reach": 0,
+        "views": 0,
+        "saved": 0,
+        "likes": 0,
+        "shares": 0,
+        "comments": 0
+      },
+      "reel": {
+        "reach": 1,
+        "views": 1,
+        "saved": 0,
+        "likes": 0,
+        "shares": 0,
+        "comments": 0
+      },
+      "at": "2027-01-02T21:00+09:00"
+    }
   },
   "066": {
     "date": "2027-01-03",
